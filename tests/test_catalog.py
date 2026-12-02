@@ -148,16 +148,54 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("tournament:google_sheet:fixture", merged.evidence)
 
     def test_identity_mismatch_quarantine_survives_seed_reimport(self):
-        # Regression: the tournament seed that originally listed a replaced
-        # beatmapset used to re-verify it on the next import.
-        catalog = Catalog(
-            [entry(artist="cosMo@bousouP", title="Oceanus", evidence=["reconcile:identity-mismatch"], confidence="candidate")]
+        # The next monthly seed refresh must not restore evidence, blank fields,
+        # modes or composition metadata belonging to the previous song.
+        current = entry(
+            artist="cosMo@bousouP",
+            title="Oceanus",
+            source="Deemo",
+            creator="",
+            modes=["mania"],
+            status="graveyard",
+            evidence=["reconcile:identity-mismatch"],
+            confidence="candidate",
         )
-        merged, _ = catalog.merge(
-            entry(artist="LeaF", title="Arianrhod", evidence=["tmc:2nd", "tournament:467"], confidence="verified")
+        catalog = Catalog([current])
+        before = current.to_dict()
+        stale_seed = entry(
+            artist="LeaF",
+            title="Arianrhod",
+            evidence=["tmc:2nd", "tournament:467"],
+            confidence="verified",
+            touhou_kind="arrangement",
+            origin_games=["Touhou Project"],
+            original_themes=["Lunar Clock ~ Luna Dial"],
+            last_checked="2026-12-01",
         )
-        self.assertEqual(merged.confidence, "candidate")
-        self.assertIn("reconcile:identity-mismatch", merged.evidence)
+        for _ in range(2):
+            merged, changed = catalog.merge(stale_seed, fill_metadata_only=True)
+            self.assertFalse(changed)
+            self.assertEqual(merged.to_dict(), before)
+
+        # The quarantine must not freeze fresh osu! metadata.
+        refreshed, changed = catalog.merge(
+            entry(
+                artist="cosMo@bousouP",
+                title="Oceanus",
+                creator="Current Mapper",
+                source="Deemo",
+                modes=["mania"],
+                status="pending",
+                evidence=["reconcile:identity-mismatch"],
+                confidence="candidate",
+                last_checked="2026-12-02",
+            )
+        )
+        self.assertTrue(changed)
+        self.assertEqual(refreshed.creator, "Current Mapper")
+        self.assertEqual(refreshed.status, "pending")
+        self.assertEqual(refreshed.confidence, "candidate")
+        self.assertEqual(refreshed.evidence, ["reconcile:identity-mismatch"])
 
     def test_fill_metadata_only_keeps_existing_osu_metadata(self):
         catalog = Catalog([entry(title="Current Title", source="", status="unknown")])
