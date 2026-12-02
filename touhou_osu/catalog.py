@@ -104,6 +104,13 @@ class Catalog:
             self.entries[incoming.beatmapset_id] = incoming
             return incoming, True
 
+        # A seed records historical membership by ID, not the current song.
+        # After a confirmed identity replacement, even a blank field must not
+        # be filled from the old snapshot, and stale evidence must stay removed.
+        # Live osu! refreshes still use the normal merge path.
+        if fill_metadata_only and IDENTITY_MISMATCH_MARKER in current.evidence:
+            return current, False
+
         before = current.to_dict()
         for field_name in ("artist", "title", "creator", "source", "status", "osu_last_updated"):
             value = getattr(incoming, field_name)

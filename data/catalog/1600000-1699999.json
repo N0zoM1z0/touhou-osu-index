@@ -2514,9 +2514,7 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "reconcile:identity-mismatch",
-        "tmc:2nd",
-        "tournament:467"
+        "reconcile:identity-mismatch"
       ],
       "confidence": "candidate",
       "last_checked": "2026-12-01",
