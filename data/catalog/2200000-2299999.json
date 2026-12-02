@@ -304,6 +304,26 @@
       "osu_last_updated": "2024-09-28T08:44:29Z"
     },
     {
+      "beatmapset_id": 2211151,
+      "artist": "",
+      "title": "beatmapsets/2211151#osu/4850321",
+      "creator": "",
+      "source": "",
+      "status": "unknown",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "forum_queue:sd_touhou"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-01",
+      "osu_last_updated": null
+    },
+    {
       "beatmapset_id": 2211447,
       "artist": "ZUN",
       "title": "U.N. Owen wa Kanojo Nano ka?",

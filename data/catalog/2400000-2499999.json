@@ -2738,12 +2738,13 @@
       "evidence": [
         "discovery_query:source=Imperishable Night",
         "discovery_query:source=東方永夜抄",
+        "forum_queue:sd_touhou",
         "manual:candidate",
         "osu_source",
         "review:source-pass2-2026-09-14"
       ],
       "confidence": "candidate",
-      "last_checked": "2026-10-01",
+      "last_checked": "2026-12-01",
       "osu_last_updated": "2026-09-23T10:06:16Z"
     },
     {
@@ -3062,10 +3063,11 @@
       "evidence": [
         "discovery_query:source=Fossilized Wonders",
         "discovery_query:source=東方錦上京",
+        "forum_queue:sd_touhou",
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2026-12-01",
       "osu_last_updated": "2026-09-20T06:53:45Z"
     },
     {

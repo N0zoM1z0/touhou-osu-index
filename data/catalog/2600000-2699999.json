@@ -2341,6 +2341,26 @@
       "osu_last_updated": "2026-09-06T13:01:40Z"
     },
     {
+      "beatmapset_id": 2617069,
+      "artist": "",
+      "title": "beatmapsets/2617069#osu/5870025",
+      "creator": "",
+      "source": "",
+      "status": "unknown",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "forum_queue:sd_touhou"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-01",
+      "osu_last_updated": null
+    },
+    {
       "beatmapset_id": 2617851,
       "artist": "A-One",
       "title": "Magic Girl !!",
@@ -2576,6 +2596,26 @@
       "osu_last_updated": "2026-10-11T00:57:30Z"
     },
     {
+      "beatmapset_id": 2631537,
+      "artist": "",
+      "title": "beatmapsets/2631537#osu/5919654",
+      "creator": "",
+      "source": "",
+      "status": "unknown",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "forum_queue:sd_touhou"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-01",
+      "osu_last_updated": null
+    },
+    {
       "beatmapset_id": 2631780,
       "artist": "Halozy feat. Tsubaki",
       "title": "Kyun Kyun Tamaran Inaba-tan.",
@@ -2642,6 +2682,26 @@
       "confidence": "verified",
       "last_checked": "2026-11-22",
       "osu_last_updated": "2026-10-29T17:51:11Z"
+    },
+    {
+      "beatmapset_id": 2642501,
+      "artist": "",
+      "title": "beatmapsets/2642501#osu/5961410",
+      "creator": "",
+      "source": "",
+      "status": "unknown",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "forum_queue:sd_touhou"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-01",
+      "osu_last_updated": null
     }
   ]
 }
