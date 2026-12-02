@@ -1665,9 +1665,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:IOSYS"
+        "discovery_query:IOSYS",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2017-08-11T17:51:54Z"
     },
@@ -1862,9 +1864,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:IOSYS"
+        "discovery_query:IOSYS",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2017-09-10T16:49:06Z"
     },
@@ -1945,14 +1949,20 @@
       "modes": [
         "taiko"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "arrangement",
+      "origin_games": [
+        "東方永夜抄 ～ Imperishable Night."
+      ],
+      "original_themes": [
+        "月まで届け、不死の煙"
+      ],
       "evidence": [
         "discovery_query:ZUN",
-        "mapper_tags"
+        "manual:verified",
+        "mapper_tags",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "verified",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2022-03-19T14:19:36Z"
     },
@@ -2221,9 +2231,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:IOSYS"
+        "discovery_query:IOSYS",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2017-12-29T16:29:54Z"
     },
@@ -2673,9 +2685,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:IOSYS"
+        "discovery_query:IOSYS",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2022-09-05T07:23:14Z"
     },
@@ -3049,14 +3063,20 @@
       "modes": [
         "mania"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "arrangement",
+      "origin_games": [
+        "東方紅魔郷 ～ the Embodiment of Scarlet Devil."
+      ],
+      "original_themes": [
+        "上海紅茶館 ～ Chinese Tea"
+      ],
       "evidence": [
         "discovery_query:Team Shanghai Alice",
-        "mapper_tags"
+        "manual:verified",
+        "mapper_tags",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "verified",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2019-05-25T06:55:41Z"
     },

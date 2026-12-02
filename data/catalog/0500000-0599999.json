@@ -1319,14 +1319,25 @@
       "modes": [
         "osu"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "mixed",
+      "origin_games": [
+        "東方紅魔郷 ～ the Embodiment of Scarlet Devil.",
+        "東方花映塚 ～ Phantasmagoria of Flower View.",
+        "東方風神録 ～ Mountain of Faith."
+      ],
+      "original_themes": [
+        "おてんば恋娘",
+        "フラワリングナイト",
+        "少女が見た日本の原風景",
+        "彼岸帰航 ～ Riverside View"
+      ],
       "evidence": [
         "discovery_query:Halozy",
-        "discovery_query:UNDEAD CORPORATION"
+        "discovery_query:UNDEAD CORPORATION",
+        "manual:verified",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "verified",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2017-07-04T11:21:17Z"
     },
@@ -1340,14 +1351,25 @@
       "modes": [
         "taiko"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "mixed",
+      "origin_games": [
+        "東方紅魔郷 ～ the Embodiment of Scarlet Devil.",
+        "東方花映塚 ～ Phantasmagoria of Flower View.",
+        "東方風神録 ～ Mountain of Faith."
+      ],
+      "original_themes": [
+        "おてんば恋娘",
+        "フラワリングナイト",
+        "少女が見た日本の原風景",
+        "彼岸帰航 ～ Riverside View"
+      ],
       "evidence": [
         "discovery_query:Halozy",
-        "discovery_query:UNDEAD CORPORATION"
+        "discovery_query:UNDEAD CORPORATION",
+        "manual:verified",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "verified",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2023-10-01T14:01:31Z"
     },
@@ -1386,9 +1408,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:IOSYS"
+        "discovery_query:IOSYS",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2016-12-28T14:58:35Z"
     },
@@ -3380,15 +3404,21 @@
       "modes": [
         "mania"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "arrangement",
+      "origin_games": [
+        "東方地霊殿 ～ Subterranean Animism."
+      ],
+      "original_themes": [
+        "緑眼のジェラシー"
+      ],
       "evidence": [
         "discovery_query:上海アリス幻樂団",
         "known_touhou_artist",
-        "mapper_tags"
+        "manual:verified",
+        "mapper_tags",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "verified",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2019-04-21T07:48:20Z"
     },

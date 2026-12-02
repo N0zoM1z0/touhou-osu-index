@@ -1439,14 +1439,22 @@
       "modes": [
         "mania"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "mixed",
+      "origin_games": [
+        "東方星蓮船 ～ Undefined Fantastic Object.",
+        "東方紅魔郷 ～ the Embodiment of Scarlet Devil."
+      ],
+      "original_themes": [
+        "月時計 ～ ルナ・ダイアル",
+        "虎柄の毘沙門天"
+      ],
       "evidence": [
         "discovery_query:C-CLAYS",
-        "mapper_tags"
+        "manual:verified",
+        "mapper_tags",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "verified",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2023-09-11T20:17:20Z"
     },
@@ -1485,9 +1493,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:IOSYS"
+        "discovery_query:IOSYS",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2016-04-25T12:32:27Z"
     },
@@ -3196,9 +3206,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:Alstroemeria Records"
+        "discovery_query:Alstroemeria Records",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2016-12-11T22:56:17Z"
     },
@@ -3273,9 +3285,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:IOSYS"
+        "discovery_query:IOSYS",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2016-11-12T19:09:58Z"
     },
@@ -3846,9 +3860,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:IOSYS"
+        "discovery_query:IOSYS",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2016-12-06T15:12:12Z"
     },
@@ -4027,16 +4043,22 @@
       "modes": [
         "mania"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "arrangement",
+      "origin_games": [
+        "東方地霊殿 ～ Subterranean Animism."
+      ],
+      "original_themes": [
+        "緑眼のジェラシー"
+      ],
       "evidence": [
         "discovery_query:東方",
         "discovery_query:東方Project",
         "known_touhou_artist",
-        "mapper_tags"
+        "manual:verified",
+        "mapper_tags",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "verified",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2017-01-14T15:09:12Z"
     },
@@ -4429,9 +4451,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:Diao ye zong"
+        "discovery_query:Diao ye zong",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2016-09-13T09:53:20Z"
     },

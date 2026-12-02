@@ -2653,14 +2653,20 @@
       "modes": [
         "osu"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "arrangement",
+      "origin_games": [
+        "東方地霊殿 ～ Subterranean Animism."
+      ],
+      "original_themes": [
+        "緑眼のジェラシー"
+      ],
       "evidence": [
         "discovery_query:source=Subterranean Animism",
         "discovery_query:source=東方",
         "discovery_query:source=東方地霊殿",
-        "osu_source"
+        "manual:verified",
+        "osu_source",
+        "review:weekly-discovery-2026-12-02"
       ],
       "confidence": "verified",
       "last_checked": "2026-11-30",
@@ -2676,13 +2682,19 @@
       "modes": [
         "osu"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "arrangement",
+      "origin_games": [
+        "東方花映塚 ～ Phantasmagoria of Flower View."
+      ],
+      "original_themes": [
+        "魂の花 ～ Another Dream..."
+      ],
       "evidence": [
         "discovery_query:source=Phantasmagoria of Flower View",
         "discovery_query:source=東方花映塚",
-        "osu_source"
+        "manual:verified",
+        "osu_source",
+        "review:weekly-discovery-2026-12-02"
       ],
       "confidence": "verified",
       "last_checked": "2026-11-30",

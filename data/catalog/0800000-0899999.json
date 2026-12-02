@@ -228,16 +228,20 @@
         "mania",
         "taiko"
       ],
-      "touhou_kind": "unknown",
+      "touhou_kind": "arrangement",
       "origin_games": [],
-      "original_themes": [],
+      "original_themes": [
+        "雪月桜花の国"
+      ],
       "evidence": [
         "discovery_query:UNDEAD CORPORATION",
         "discovery_query:上海アリス幻樂団",
         "known_touhou_artist",
-        "mapper_tags"
+        "manual:verified",
+        "mapper_tags",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "verified",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2018-07-26T16:20:43Z"
     },
@@ -2424,9 +2428,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:Diao ye zong"
+        "discovery_query:Diao ye zong",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2018-11-21T23:52:39Z"
     },
@@ -2658,9 +2664,11 @@
       "original_themes": [],
       "evidence": [
         "discovery_query:Adust Rain",
-        "known_touhou_artist"
+        "known_touhou_artist",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2021-10-16T12:24:22Z"
     },
@@ -4296,14 +4304,20 @@
       "modes": [
         "mania"
       ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
+      "touhou_kind": "arrangement",
+      "origin_games": [
+        "東方永夜抄 ～ Imperishable Night."
+      ],
+      "original_themes": [
+        "月まで届け、不死の煙"
+      ],
       "evidence": [
         "discovery_query:ZUN",
-        "mapper_tags"
+        "manual:verified",
+        "mapper_tags",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "verified",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2019-07-01T13:42:05Z"
     },

@@ -1695,9 +1695,11 @@
       "original_themes": [],
       "evidence": [
         "discovery_query:Adust Rain",
-        "known_touhou_artist"
+        "known_touhou_artist",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2022-11-06T10:42:30Z"
     },
@@ -2412,9 +2414,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:Halozy"
+        "discovery_query:Halozy",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2019-05-07T01:39:29Z"
     },
@@ -2526,9 +2530,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:Halozy"
+        "discovery_query:Halozy",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2019-06-21T15:12:14Z"
     },

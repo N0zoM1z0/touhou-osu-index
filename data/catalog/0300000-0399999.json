@@ -2826,9 +2826,11 @@
       "original_themes": [],
       "evidence": [
         "discovery_query:Halozy",
-        "known_touhou_artist"
+        "known_touhou_artist",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2015-11-20T12:24:59Z"
     },
@@ -3882,9 +3884,11 @@
       "origin_games": [],
       "original_themes": [],
       "evidence": [
-        "discovery_query:Alstroemeria Records"
+        "discovery_query:Alstroemeria Records",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2016-10-21T21:32:41Z"
     },
@@ -4330,9 +4334,11 @@
       "original_themes": [],
       "evidence": [
         "discovery_query:Halozy",
-        "known_touhou_artist"
+        "known_touhou_artist",
+        "manual:excluded",
+        "review:weekly-discovery-2026-12-02"
       ],
-      "confidence": "candidate",
+      "confidence": "excluded",
       "last_checked": "2026-11-30",
       "osu_last_updated": "2018-03-13T20:08:57Z"
     },
