@@ -1380,6 +1380,26 @@
       "osu_last_updated": "2023-01-25T01:02:13Z"
     },
     {
+      "beatmapset_id": 1928983,
+      "artist": "Various Artists",
+      "title": "_IceRain's 6K Advanced Collection",
+      "creator": "_IceRain",
+      "source": "",
+      "status": "loved",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Halozy"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2023-04-08T19:40:23Z"
+    },
+    {
       "beatmapset_id": 1929270,
       "artist": "EastNewSound",
       "title": "Nijiiro Kekkai, Gekkyou no Goku",
@@ -1478,6 +1498,27 @@
       "confidence": "verified",
       "last_checked": "2026-10-01",
       "osu_last_updated": "2023-12-10T15:30:20Z"
+    },
+    {
+      "beatmapset_id": 1930737,
+      "artist": "Yooh",
+      "title": "Shanghai Kouchakan ~ Chinese Tea Orchid Remix",
+      "creator": "Noch Einen",
+      "source": "SOUND VOLTEX II -infinite infection-",
+      "status": "ranked",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Team Shanghai Alice",
+        "mapper_tags"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2023-05-07T14:28:39Z"
     },
     {
       "beatmapset_id": 1931120,

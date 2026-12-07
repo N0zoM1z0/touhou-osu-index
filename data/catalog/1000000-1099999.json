@@ -4504,6 +4504,51 @@
       "osu_last_updated": "2020-01-08T20:54:29Z"
     },
     {
+      "beatmapset_id": 1091149,
+      "artist": "UNDEAD CORPORATION",
+      "title": "Yume",
+      "creator": "Daletto",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "catch"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:UNDEAD CORPORATION",
+        "known_touhou_artist",
+        "mapper_tags"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-02-02T12:34:46Z"
+    },
+    {
+      "beatmapset_id": 1091179,
+      "artist": "UNDEAD CORPORATION",
+      "title": "Sunny Miracle no Benigiri Ihen",
+      "creator": "tatatat",
+      "source": "東方三月精　～ Strange and Bright Nature Deity.",
+      "status": "ranked",
+      "modes": [
+        "mania",
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:UNDEAD CORPORATION",
+        "known_touhou_artist",
+        "mapper_tags"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-01-26T21:13:53Z"
+    },
+    {
       "beatmapset_id": 1091216,
       "artist": "Diao Ye Zong feat. Meramipop",
       "title": "Hocus Pocus",

@@ -167,6 +167,26 @@
       "osu_last_updated": "2022-05-06T13:04:23Z"
     },
     {
+      "beatmapset_id": 1411134,
+      "artist": "beatMARIO",
+      "title": "Shiokara Splash",
+      "creator": "Issuko",
+      "source": "Splatoon",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:COOL&CREATE"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2022-01-11T23:29:12Z"
+    },
+    {
       "beatmapset_id": 1411711,
       "artist": "Suwawa Records",
       "title": "Lunatic Re:DriVe",
@@ -1630,6 +1650,26 @@
       "osu_last_updated": "2022-01-06T20:19:11Z"
     },
     {
+      "beatmapset_id": 1465077,
+      "artist": "Aitsuki Nakuru",
+      "title": "Azura Luno",
+      "creator": "Keqing",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Diao ye zong"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-05-18T16:54:09Z"
+    },
+    {
       "beatmapset_id": 1466750,
       "artist": "LiLA'c Records",
       "title": "Aimless Voyage",
@@ -1778,6 +1818,26 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2025-04-22T09:09:57Z"
+    },
+    {
+      "beatmapset_id": 1471446,
+      "artist": "Aitsuki Nakuru",
+      "title": "Azura Luno",
+      "creator": "SMOKELIND",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Diao ye zong"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-07-11T20:04:33Z"
     },
     {
       "beatmapset_id": 1471755,
@@ -2074,6 +2134,26 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2021-08-10T18:35:42Z"
+    },
+    {
+      "beatmapset_id": 1482982,
+      "artist": "Houshou Marine",
+      "title": "Ahoy!! Warera Houshou Kaizokudan*",
+      "creator": "Luscent",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:IOSYS"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-06-29T06:21:51Z"
     },
     {
       "beatmapset_id": 1483091,

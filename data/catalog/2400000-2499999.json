@@ -3173,6 +3173,28 @@
       "osu_last_updated": "2026-02-10T16:49:18Z"
     },
     {
+      "beatmapset_id": 2483354,
+      "artist": "Holmgang Ov Gensokyo",
+      "title": "Create to Destroy",
+      "creator": "reisen91937",
+      "source": "東方怪綺談　～ Mystic Square",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:source=Mystic Square",
+        "discovery_query:source=東方怪綺談",
+        "osu_source"
+      ],
+      "confidence": "verified",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2026-11-28T07:05:29Z"
+    },
+    {
       "beatmapset_id": 2483592,
       "artist": "RUON feat. Meramipop",
       "title": "Secret Desire - Dyes Remix -",

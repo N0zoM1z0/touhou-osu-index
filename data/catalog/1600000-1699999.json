@@ -1476,6 +1476,26 @@
       "osu_last_updated": "2022-07-19T16:48:21Z"
     },
     {
+      "beatmapset_id": 1646183,
+      "artist": "fallen shepherd feat. RabbiTon Strings",
+      "title": "ENDYMION (long edit)",
+      "creator": "dtn",
+      "source": "DanceDanceRevolution A",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:COOL&CREATE"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2022-06-17T04:50:47Z"
+    },
+    {
       "beatmapset_id": 1647421,
       "artist": "katagiri",
       "title": "Buta Musou",

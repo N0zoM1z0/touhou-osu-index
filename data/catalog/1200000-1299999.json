@@ -30,6 +30,27 @@
       "osu_last_updated": "2020-06-26T11:49:27Z"
     },
     {
+      "beatmapset_id": 1201708,
+      "artist": "Adust Rain",
+      "title": "Misery Song",
+      "creator": "gazimal",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Adust Rain",
+        "known_touhou_artist"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-05-22T14:13:10Z"
+    },
+    {
       "beatmapset_id": 1201974,
       "artist": "BLANKFIELD",
       "title": "Voyage",
@@ -1562,6 +1583,26 @@
       "osu_last_updated": "2020-12-30T13:12:16Z"
     },
     {
+      "beatmapset_id": 1243733,
+      "artist": "fallen shepherd feat. RabbiTon Strings",
+      "title": "ENDYMION (long edit)",
+      "creator": "hehe",
+      "source": "DanceDanceRevolution A",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:COOL&CREATE"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-12-01T15:36:33Z"
+    },
+    {
       "beatmapset_id": 1244065,
       "artist": "Chata",
       "title": "Remind",
@@ -1704,6 +1745,26 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2020-10-13T22:02:47Z"
+    },
+    {
+      "beatmapset_id": 1247857,
+      "artist": "Various Artists",
+      "title": "Songs Compilation IV",
+      "creator": "Sotarks",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Halozy"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-09-04T00:07:56Z"
     },
     {
       "beatmapset_id": 1247908,
@@ -1856,6 +1917,27 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2020-08-31T19:31:12Z"
+    },
+    {
+      "beatmapset_id": 1248921,
+      "artist": "Various Artists",
+      "title": "osu!mania memories",
+      "creator": "PokeSky",
+      "source": "",
+      "status": "loved",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:UNDEAD CORPORATION",
+        "mapper_tags"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2022-08-31T06:24:00Z"
     },
     {
       "beatmapset_id": 1249198,
@@ -2140,6 +2222,26 @@
       "osu_last_updated": "2020-12-12T14:51:54Z"
     },
     {
+      "beatmapset_id": 1254015,
+      "artist": "ARM x Komso feat. Nanahira",
+      "title": "Onegai! Kon kon Oinarisama",
+      "creator": "ColdTooth",
+      "source": "Muse Dash",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:COOL&CREATE"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-12-25T17:17:13Z"
+    },
+    {
       "beatmapset_id": 1254473,
       "artist": "t+pazolite",
       "title": "Night of Knights (tpz Overheat Remix)",
@@ -2165,6 +2267,26 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2020-09-09T17:02:58Z"
+    },
+    {
+      "beatmapset_id": 1255066,
+      "artist": "ARM x Komso feat. Nanahira",
+      "title": "Onegai! Kon kon Oinarisama",
+      "creator": "FLeVI",
+      "source": "Muse Dash",
+      "status": "ranked",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:COOL&CREATE"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-09-11T15:27:50Z"
     },
     {
       "beatmapset_id": 1255445,
