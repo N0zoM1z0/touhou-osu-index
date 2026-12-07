@@ -977,6 +977,29 @@
       "osu_last_updated": "2026-06-18T21:03:25Z"
     },
     {
+      "beatmapset_id": 2525420,
+      "artist": "EastNewSound",
+      "title": "Black Lotus",
+      "creator": "-Ady",
+      "source": "東方花映塚　～ Phantasmagoria of Flower View.",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:source=Phantasmagoria of Flower View",
+        "discovery_query:source=東方花映塚",
+        "discovery_query:上海アリス幻樂団",
+        "osu_source"
+      ],
+      "confidence": "verified",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2026-11-21T17:13:07Z"
+    },
+    {
       "beatmapset_id": 2525813,
       "artist": "Masayoshi Minoshima",
       "title": "Bad Apple!! feat. nomico",

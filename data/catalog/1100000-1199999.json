@@ -144,6 +144,30 @@
       "osu_last_updated": "2020-05-26T21:37:10Z"
     },
     {
+      "beatmapset_id": 1101310,
+      "artist": "ARM (IOSYS)",
+      "title": "Hanayagu Mugen no Shoujo-tachi",
+      "creator": "[_-Kukkai-_]",
+      "source": "東方キャノンボール",
+      "status": "ranked",
+      "modes": [
+        "catch"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:COOL&CREATE",
+        "discovery_query:IOSYS",
+        "discovery_query:Shinra-Bansho",
+        "discovery_query:source=東方",
+        "mapper_tags"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-02-22T18:30:13Z"
+    },
+    {
       "beatmapset_id": 1101836,
       "artist": "Diao Ye Zong feat. Kushi",
       "title": "Gensou Hoshigami Shinkou",
@@ -1544,6 +1568,27 @@
       "osu_last_updated": "2021-08-19T10:10:44Z"
     },
     {
+      "beatmapset_id": 1129867,
+      "artist": "UNDEAD CORPORATION",
+      "title": "White Reflection",
+      "creator": "Zelq",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:UNDEAD CORPORATION",
+        "known_touhou_artist"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-04-22T19:15:04Z"
+    },
+    {
       "beatmapset_id": 1130197,
       "artist": "UNDEAD CORPORATION",
       "title": "Everything will freeze",
@@ -1594,6 +1639,26 @@
       "confidence": "probable",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2020-12-10T03:10:28Z"
+    },
+    {
+      "beatmapset_id": 1130778,
+      "artist": "uno feat. Chiyoko (IOSYS)",
+      "title": "disco KAWAii",
+      "creator": "ByeForNow",
+      "source": "SOUND VOLTEX III GRAVITY WARS",
+      "status": "ranked",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:IOSYS"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2023-10-13T00:33:02Z"
     },
     {
       "beatmapset_id": 1131813,
@@ -2107,6 +2172,28 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2020-07-26T18:48:26Z"
+    },
+    {
+      "beatmapset_id": 1147179,
+      "artist": "UNDEAD CORPORATION",
+      "title": "Yume",
+      "creator": "ginjani",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:UNDEAD CORPORATION",
+        "known_touhou_artist",
+        "mapper_tags"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-09-11T15:49:10Z"
     },
     {
       "beatmapset_id": 1149977,
@@ -3005,6 +3092,27 @@
       "osu_last_updated": "2020-05-10T17:34:07Z"
     },
     {
+      "beatmapset_id": 1166413,
+      "artist": "hsiu",
+      "title": "remade my hands & smile",
+      "creator": "Idealism",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Alstroemeria Records",
+        "mapper_tags"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-05-10T23:09:22Z"
+    },
+    {
       "beatmapset_id": 1166609,
       "artist": "UNDEAD CORPORATION",
       "title": "Sunny Miracle no Benigiri Ihen",
@@ -3461,6 +3569,28 @@
       "osu_last_updated": "2026-09-23T17:32:57Z"
     },
     {
+      "beatmapset_id": 1179938,
+      "artist": "UNDEAD CORPORATION",
+      "title": "Embraced by the Flame",
+      "creator": "Daletto",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "catch"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:UNDEAD CORPORATION",
+        "known_touhou_artist",
+        "mapper_tags"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-10-02T11:05:16Z"
+    },
+    {
       "beatmapset_id": 1179980,
       "artist": "FELT",
       "title": "crescent moon",
@@ -3571,6 +3701,26 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2020-11-04T22:39:36Z"
+    },
+    {
+      "beatmapset_id": 1181237,
+      "artist": "Nanahira",
+      "title": "Bakuure! Match Uri no Haken Shoujo (Cut Ver.)",
+      "creator": "Rhezie",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:IOSYS"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2020-10-23T12:30:21Z"
     },
     {
       "beatmapset_id": 1181310,

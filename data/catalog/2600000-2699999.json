@@ -225,6 +225,28 @@
       "osu_last_updated": "2026-09-02T15:13:13Z"
     },
     {
+      "beatmapset_id": 2601834,
+      "artist": "YaboiMatoi",
+      "title": "Love-Colored Master Spark",
+      "creator": "TheBigSadd",
+      "source": "東方永夜抄　～ Imperishable Night.",
+      "status": "ranked",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:source=Imperishable Night",
+        "discovery_query:source=東方永夜抄",
+        "osu_source"
+      ],
+      "confidence": "verified",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2026-11-25T19:22:46Z"
+    },
+    {
       "beatmapset_id": 2601979,
       "artist": "UNDEAD CORPORATION",
       "title": "Bloodstained Nocturne",
@@ -2684,6 +2706,29 @@
       "osu_last_updated": "2026-10-29T17:51:11Z"
     },
     {
+      "beatmapset_id": 2642261,
+      "artist": "UNDEAD CORPORATION",
+      "title": "Embraced by the Flame",
+      "creator": "eZmmR",
+      "source": "東方地霊殿　～ Subterranean Animism.",
+      "status": "ranked",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:source=Subterranean Animism",
+        "discovery_query:source=東方地霊殿",
+        "discovery_query:UNDEAD CORPORATION",
+        "osu_source"
+      ],
+      "confidence": "verified",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2026-12-03T12:17:09Z"
+    },
+    {
       "beatmapset_id": 2642501,
       "artist": "",
       "title": "beatmapsets/2642501#osu/5961410",
@@ -2702,6 +2747,29 @@
       "confidence": "candidate",
       "last_checked": "2026-12-01",
       "osu_last_updated": null
+    },
+    {
+      "beatmapset_id": 2645192,
+      "artist": "Adust Rain",
+      "title": "Eleven Stud",
+      "creator": "Kanui",
+      "source": "東方地霊殿　～ Subterranean Animism.",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Adust Rain",
+        "discovery_query:source=Subterranean Animism",
+        "discovery_query:source=東方地霊殿",
+        "osu_source"
+      ],
+      "confidence": "verified",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2026-11-24T21:46:09Z"
     },
     {
       "beatmapset_id": 2651302,

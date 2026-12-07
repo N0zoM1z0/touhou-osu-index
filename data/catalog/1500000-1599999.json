@@ -2806,6 +2806,27 @@
       "osu_last_updated": "2022-06-09T20:56:39Z"
     },
     {
+      "beatmapset_id": 1596626,
+      "artist": "IOSYS",
+      "title": "Otome Gokoro x Kyokuchuu Hatto ~dandara shooting MIX~",
+      "creator": "Genjuro",
+      "source": "学園☆新選組！～乙女ゴコロと局中法度～",
+      "status": "loved",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:IOSYS",
+        "known_touhou_artist"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2026-06-28T12:35:54Z"
+    },
+    {
       "beatmapset_id": 1597785,
       "artist": "IRON ATTACK!",
       "title": "INEXPERIENCE",

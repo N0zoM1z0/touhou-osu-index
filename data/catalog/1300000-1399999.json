@@ -55,6 +55,47 @@
       "osu_last_updated": "2022-04-02T21:42:18Z"
     },
     {
+      "beatmapset_id": 1302044,
+      "artist": "ARM x Komso feat. Nanahira",
+      "title": "Onegai! Kon kon Oinarisama",
+      "creator": "Len",
+      "source": "Muse Dash",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:COOL&CREATE",
+        "discovery_query:IOSYS"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-06-28T15:39:33Z"
+    },
+    {
+      "beatmapset_id": 1303143,
+      "artist": "REDALiCE feat. Usada Pekora & Sakura Miko",
+      "title": "Peko Miko Daisensou!!",
+      "creator": "Amateurre",
+      "source": "WACCA Lily",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:IOSYS"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-03-04T15:34:22Z"
+    },
+    {
       "beatmapset_id": 1303204,
       "artist": "Camellia",
       "title": "werewolf howls. ['Growling' Long ver.]",
@@ -321,6 +362,26 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2020-11-22T15:09:17Z"
+    },
+    {
+      "beatmapset_id": 1306575,
+      "artist": "ARM (IOSYS) + Brasscapsule",
+      "title": "Jazz is Rad",
+      "creator": "DeviousPanda",
+      "source": "jubeat clan",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:IOSYS"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-10-27T18:49:14Z"
     },
     {
       "beatmapset_id": 1306610,
@@ -1356,6 +1417,26 @@
       "osu_last_updated": "2021-01-01T21:03:39Z"
     },
     {
+      "beatmapset_id": 1338234,
+      "artist": "Aitsuki Nakuru",
+      "title": "Azura Luno",
+      "creator": "Nepoch",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Diao ye zong"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-02-21T19:51:40Z"
+    },
+    {
       "beatmapset_id": 1338852,
       "artist": "Alstroemeria Records",
       "title": "Bad Apple!! feat. nomico",
@@ -1408,6 +1489,29 @@
       "osu_last_updated": "2021-03-27T21:07:12Z"
     },
     {
+      "beatmapset_id": 1342305,
+      "artist": "FELT",
+      "title": "Songs Compilation",
+      "creator": "Hey lululu",
+      "source": "東方Project",
+      "status": "ranked",
+      "modes": [
+        "osu",
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:source=東方",
+        "discovery_query:source=東方Project",
+        "osu_source"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-10-07T06:21:18Z"
+    },
+    {
       "beatmapset_id": 1342688,
       "artist": "Demetori",
       "title": "The Grimoire of Alice ~ Fushigi no Kuni no Alice",
@@ -1428,6 +1532,28 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2022-01-05T16:29:56Z"
+    },
+    {
+      "beatmapset_id": 1343323,
+      "artist": "Diao Ye Zong feat. Meramipop",
+      "title": "Karakurenai no Kage",
+      "creator": "Nao Tomori",
+      "source": "東方スペルバブル",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Diao ye zong",
+        "discovery_query:source=東方",
+        "mapper_tags"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2021-03-22T00:06:31Z"
     },
     {
       "beatmapset_id": 1344393,
@@ -1795,6 +1921,29 @@
       "confidence": "verified",
       "last_checked": "2026-12-01",
       "osu_last_updated": "2022-08-14T21:23:05Z"
+    },
+    {
+      "beatmapset_id": 1350314,
+      "artist": "dev",
+      "title": "lovely freezing tomboy bath",
+      "creator": "applerss",
+      "source": "東方Project",
+      "status": "loved",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:source=東方",
+        "discovery_query:source=東方Project",
+        "mapper_tags",
+        "osu_source"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2022-04-30T12:56:10Z"
     },
     {
       "beatmapset_id": 1351589,

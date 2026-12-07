@@ -289,6 +289,26 @@
       "osu_last_updated": "2022-07-18T13:16:20Z"
     },
     {
+      "beatmapset_id": 1811043,
+      "artist": "Zedd",
+      "title": "Clarity feat. Foxes (IOSYS uno DENPA Remix)",
+      "creator": "Boaz",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:IOSYS"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2024-01-09T11:28:06Z"
+    },
+    {
       "beatmapset_id": 1811874,
       "artist": "Kanpyohgo",
       "title": "Reichi no Taiyou Shinkou -Nuclear Fusion- Hardcore.edt",
@@ -1132,6 +1152,26 @@
       "osu_last_updated": "2024-10-13T12:31:34Z"
     },
     {
+      "beatmapset_id": 1838636,
+      "artist": "Various Artists",
+      "title": "7K Chordstream Practice Pack",
+      "creator": "tyrcs",
+      "source": "",
+      "status": "loved",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:UNDEAD CORPORATION"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2026-03-18T04:59:42Z"
+    },
+    {
       "beatmapset_id": 1838808,
       "artist": "IOSYS",
       "title": "Hatate no Bakkoi Satsujin Jiken",
@@ -1741,6 +1781,48 @@
       "osu_last_updated": "2022-09-25T01:45:40Z"
     },
     {
+      "beatmapset_id": 1855099,
+      "artist": "ShinRa-Bansho",
+      "title": "Hoshishizuku",
+      "creator": "SayuMana",
+      "source": "maimai でらっくす FESTiVAL",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Shinra-Bansho",
+        "known_touhou_artist"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2023-01-15T00:44:22Z"
+    },
+    {
+      "beatmapset_id": 1856309,
+      "artist": "ShinRa-Bansho",
+      "title": "Miko-sama no Aburaage disco",
+      "creator": "SuzumeAyase",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Shinra-Bansho",
+        "known_touhou_artist"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2023-04-01T18:18:32Z"
+    },
+    {
       "beatmapset_id": 1856797,
       "artist": "Minorti & HAGISOPH",
       "title": "Cruciv",
@@ -1998,6 +2080,27 @@
       "confidence": "verified",
       "last_checked": "2026-10-01",
       "osu_last_updated": "2023-07-09T04:41:01Z"
+    },
+    {
+      "beatmapset_id": 1862458,
+      "artist": "Halozy",
+      "title": "Snow Changes to a Beat Again",
+      "creator": "by-ad",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Halozy",
+        "known_touhou_artist"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2022-12-03T21:19:20Z"
     },
     {
       "beatmapset_id": 1863675,
@@ -2524,6 +2627,26 @@
       "osu_last_updated": "2025-04-06T09:53:49Z"
     },
     {
+      "beatmapset_id": 1875951,
+      "artist": "MARON (IOSYS)",
+      "title": "PIERROT KNIfE",
+      "creator": "TNTlealu",
+      "source": "SOUND VOLTEX IV HEAVENLY HAVEN",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:IOSYS"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2025-03-22T19:59:48Z"
+    },
+    {
       "beatmapset_id": 1876059,
       "artist": "LULICO vs. LOLIPO",
       "title": "We hate Touhou",
@@ -2947,6 +3070,27 @@
       "confidence": "verified",
       "last_checked": "2026-10-01",
       "osu_last_updated": "2022-11-27T04:21:00Z"
+    },
+    {
+      "beatmapset_id": 1889566,
+      "artist": "ShinRa-Bansho",
+      "title": "Kirameki Inokori Daisensou",
+      "creator": "MiyohashiKoori",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Shinra-Bansho",
+        "known_touhou_artist"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-07",
+      "osu_last_updated": "2023-05-10T16:17:03Z"
     },
     {
       "beatmapset_id": 1890039,
