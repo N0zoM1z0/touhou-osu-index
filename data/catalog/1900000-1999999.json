@@ -140,6 +140,29 @@
       "osu_last_updated": "2023-04-05T02:02:08Z"
     },
     {
+      "beatmapset_id": 1901839,
+      "artist": "UNDEAD CORPORATION",
+      "title": "Kasokeshi Mono e",
+      "creator": "lexcelent",
+      "source": "東方妖々夢　～ Perfect Cherry Blossom.",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:source=Perfect Cherry Blossom",
+        "discovery_query:source=東方妖々夢",
+        "discovery_query:UNDEAD CORPORATION",
+        "osu_source"
+      ],
+      "confidence": "verified",
+      "last_checked": "2026-12-14",
+      "osu_last_updated": "2026-11-25T14:03:42Z"
+    },
+    {
       "beatmapset_id": 1902658,
       "artist": "diaxart",
       "title": "Mr. Beast!!",
