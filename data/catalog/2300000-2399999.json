@@ -4792,6 +4792,29 @@
       "osu_last_updated": "2025-05-18T07:47:02Z"
     },
     {
+      "beatmapset_id": 2368264,
+      "artist": "ShinRa-Bansho",
+      "title": "U r my Nightmare",
+      "creator": "Aspheria",
+      "source": "東方憑依華　～ Antinomy of Common Flowers.",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Shinra-Bansho",
+        "discovery_query:source=Antinomy of Common Flowers",
+        "discovery_query:source=東方憑依華",
+        "osu_source"
+      ],
+      "confidence": "verified",
+      "last_checked": "2026-12-28",
+      "osu_last_updated": "2026-12-14T12:34:39Z"
+    },
+    {
       "beatmapset_id": 2368620,
       "artist": "beatMARIO x MARON",
       "title": "Chou Night of Knights",
