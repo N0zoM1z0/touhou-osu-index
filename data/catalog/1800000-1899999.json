@@ -289,6 +289,26 @@
       "osu_last_updated": "2022-07-18T13:16:20Z"
     },
     {
+      "beatmapset_id": 1811043,
+      "artist": "Zedd",
+      "title": "Clarity feat. Foxes (IOSYS uno DENPA Remix)",
+      "creator": "Boaz",
+      "source": "",
+      "status": "ranked",
+      "modes": [
+        "taiko"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:IOSYS"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-28",
+      "osu_last_updated": "2024-01-09T11:28:06Z"
+    },
+    {
       "beatmapset_id": 1811874,
       "artist": "Kanpyohgo",
       "title": "Reichi no Taiyou Shinkou -Nuclear Fusion- Hardcore.edt",
@@ -1132,6 +1152,26 @@
       "osu_last_updated": "2024-10-13T12:31:34Z"
     },
     {
+      "beatmapset_id": 1838636,
+      "artist": "Various Artists",
+      "title": "7K Chordstream Practice Pack",
+      "creator": "tyrcs",
+      "source": "",
+      "status": "loved",
+      "modes": [
+        "mania"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:UNDEAD CORPORATION"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-28",
+      "osu_last_updated": "2026-03-18T04:59:42Z"
+    },
+    {
       "beatmapset_id": 1838808,
       "artist": "IOSYS",
       "title": "Hatate no Bakkoi Satsujin Jiken",
@@ -1739,6 +1779,27 @@
       "confidence": "verified",
       "last_checked": "2026-10-01",
       "osu_last_updated": "2022-09-25T01:45:40Z"
+    },
+    {
+      "beatmapset_id": 1855099,
+      "artist": "ShinRa-Bansho",
+      "title": "Hoshishizuku",
+      "creator": "SayuMana",
+      "source": "maimai でらっくす FESTiVAL",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "discovery_query:Shinra-Bansho",
+        "known_touhou_artist"
+      ],
+      "confidence": "candidate",
+      "last_checked": "2026-12-28",
+      "osu_last_updated": "2023-01-15T00:44:22Z"
     },
     {
       "beatmapset_id": 1856797,
