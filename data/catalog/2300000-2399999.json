@@ -26,7 +26,7 @@
         "provenance:thbwiki"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2024-12-29T07:01:48Z"
     },
     {
@@ -34,27 +34,7 @@
       "artist": "ALiCE'S EMOTiON",
       "title": "Mami Mami Zone",
       "creator": "Kayamori Ruka",
-      "source": "東方神霊廟　～ Ten Desires",
-      "status": "pending",
-      "modes": [
-        "osu"
-      ],
-      "touhou_kind": "unknown",
-      "origin_games": [],
-      "original_themes": [],
-      "evidence": [
-        "tournament:2163"
-      ],
-      "confidence": "verified",
-      "last_checked": "2026-10-01",
-      "osu_last_updated": "2026-09-11T10:31:34Z"
-    },
-    {
-      "beatmapset_id": 2300800,
-      "artist": "Halozy feat. Nanahira",
-      "title": "Monosugoi Kuruttoru Flan-chan ga Monosugoi Uta",
-      "creator": "Pyo",
-      "source": "東方紅魔郷　～ the Embodiment of Scarlet Devil",
+      "source": "東方神霊廟　～ Ten Desires.",
       "status": "graveyard",
       "modes": [
         "osu"
@@ -66,8 +46,28 @@
         "tournament:2163"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
-      "osu_last_updated": "2026-08-30T19:55:17Z"
+      "last_checked": "2027-01-01",
+      "osu_last_updated": "2026-10-16T21:16:27Z"
+    },
+    {
+      "beatmapset_id": 2300800,
+      "artist": "Halozy feat. Nanahira",
+      "title": "Monosugoi Kuruttoru Flan-chan ga Monosugoi Uta",
+      "creator": "Pyo",
+      "source": "東方紅魔郷　～ the Embodiment of Scarlet Devil.",
+      "status": "ranked",
+      "modes": [
+        "osu"
+      ],
+      "touhou_kind": "unknown",
+      "origin_games": [],
+      "original_themes": [],
+      "evidence": [
+        "tournament:2163"
+      ],
+      "confidence": "verified",
+      "last_checked": "2027-01-01",
+      "osu_last_updated": "2026-10-15T20:02:18Z"
     },
     {
       "beatmapset_id": 2301090,
@@ -92,7 +92,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-08T10:28:43Z"
     },
     {
@@ -115,7 +115,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-02T05:51:57Z"
     },
     {
@@ -138,7 +138,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-05-24T14:02:20Z"
     },
     {
@@ -168,7 +168,7 @@
         "provenance:arrangement-chronicle-original-theme"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-11T01:35:47Z"
     },
     {
@@ -194,7 +194,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-04T03:02:53Z"
     },
     {
@@ -216,7 +216,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-05T22:24:59Z"
     },
     {
@@ -236,7 +236,7 @@
         "forum_queue:sd_touhou"
       ],
       "confidence": "candidate",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-07-10T22:06:21Z"
     },
     {
@@ -264,7 +264,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-07T11:58:00Z"
     },
     {
@@ -289,7 +289,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-01T10:59:45Z"
     },
     {
@@ -315,7 +315,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-19T19:38:33Z"
     },
     {
@@ -339,7 +339,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-08T22:15:03Z"
     },
     {
@@ -364,7 +364,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-21T19:20:50Z"
     },
     {
@@ -388,7 +388,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-13T07:05:25Z"
     },
     {
@@ -410,7 +410,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-28T14:22:58Z"
     },
     {
@@ -433,7 +433,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-25T15:32:23Z"
     },
     {
@@ -458,7 +458,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-11T21:06:44Z"
     },
     {
@@ -481,7 +481,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-09T13:41:27Z"
     },
     {
@@ -507,7 +507,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-12T15:53:22Z"
     },
     {
@@ -533,7 +533,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-25T12:40:54Z"
     },
     {
@@ -554,7 +554,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-18T01:40:26Z"
     },
     {
@@ -575,7 +575,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-19T12:03:27Z"
     },
     {
@@ -596,7 +596,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-19T12:23:42Z"
     },
     {
@@ -617,7 +617,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-19T12:29:39Z"
     },
     {
@@ -638,7 +638,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-19T12:30:05Z"
     },
     {
@@ -659,7 +659,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-19T12:48:46Z"
     },
     {
@@ -680,7 +680,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-19T13:05:53Z"
     },
     {
@@ -704,7 +704,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-19T13:50:49Z"
     },
     {
@@ -727,7 +727,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-23T13:05:22Z"
     },
     {
@@ -752,7 +752,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-14T17:35:21Z"
     },
     {
@@ -773,7 +773,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-14T19:29:46Z"
     },
     {
@@ -798,7 +798,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-16T15:37:38Z"
     },
     {
@@ -848,7 +848,7 @@
         "provenance:thbwiki"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-27T10:20:33Z"
     },
     {
@@ -869,7 +869,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-27T18:47:30Z"
     },
     {
@@ -890,7 +890,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-28T09:29:15Z"
     },
     {
@@ -915,7 +915,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-02T16:31:12Z"
     },
     {
@@ -936,7 +936,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-28T05:47:36Z"
     },
     {
@@ -957,7 +957,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-28T05:47:32Z"
     },
     {
@@ -978,7 +978,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-28T05:55:18Z"
     },
     {
@@ -999,7 +999,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-28T05:56:12Z"
     },
     {
@@ -1020,7 +1020,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-28T06:01:49Z"
     },
     {
@@ -1041,7 +1041,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-01-28T06:15:49Z"
     },
     {
@@ -1061,7 +1061,7 @@
         "tournament:google_sheet:tmf-2025:audited"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-09T18:52:21Z"
     },
     {
@@ -1085,7 +1085,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-08T03:30:39Z"
     },
     {
@@ -1106,7 +1106,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-30T03:51:36Z"
     },
     {
@@ -1130,7 +1130,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-09-24T08:04:14Z"
     },
     {
@@ -1152,7 +1152,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-21T11:41:32Z"
     },
     {
@@ -1181,7 +1181,7 @@
         "provenance:thbwiki"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-01T19:34:55Z"
     },
     {
@@ -1207,7 +1207,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-23T21:11:33Z"
     },
     {
@@ -1231,7 +1231,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-22T17:47:15Z"
     },
     {
@@ -1257,7 +1257,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-15T15:26:30Z"
     },
     {
@@ -1282,7 +1282,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-23T02:10:36Z"
     },
     {
@@ -1306,7 +1306,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-10T19:43:39Z"
     },
     {
@@ -1315,7 +1315,7 @@
       "title": "Hitomi o Tojite, Utsusu Mugen",
       "creator": "Scarlet3562",
       "source": "東方地霊殿　～ Subterranean Animism.",
-      "status": "pending",
+      "status": "graveyard",
       "modes": [
         "osu"
       ],
@@ -1328,7 +1328,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-09-13T08:46:06Z"
     },
     {
@@ -1353,7 +1353,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-06T13:13:12Z"
     },
     {
@@ -1377,7 +1377,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-11-13T04:15:14Z"
     },
     {
@@ -1405,7 +1405,7 @@
         "provenance:arrangement-chronicle-original-theme"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-11T15:30:51Z"
     },
     {
@@ -1430,7 +1430,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-18T23:34:39Z"
     },
     {
@@ -1454,7 +1454,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-31T02:15:41Z"
     },
     {
@@ -1479,7 +1479,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-03T11:50:58Z"
     },
     {
@@ -1506,7 +1506,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-13T21:42:13Z"
     },
     {
@@ -1528,7 +1528,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-04T06:38:41Z"
     },
     {
@@ -1549,7 +1549,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-17T12:14:50Z"
     },
     {
@@ -1570,7 +1570,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-09-22T13:41:09Z"
     },
     {
@@ -1591,7 +1591,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-17T12:18:02Z"
     },
     {
@@ -1612,7 +1612,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-17T12:24:01Z"
     },
     {
@@ -1633,7 +1633,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-17T12:41:48Z"
     },
     {
@@ -1654,7 +1654,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-17T12:48:45Z"
     },
     {
@@ -1695,7 +1695,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-17T12:48:52Z"
     },
     {
@@ -1716,7 +1716,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-11-30T15:39:18Z"
     },
     {
@@ -1737,7 +1737,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-18T04:02:47Z"
     },
     {
@@ -1765,7 +1765,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-13T17:12:37Z"
     },
     {
@@ -1791,7 +1791,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-18T18:12:01Z"
     },
     {
@@ -1820,7 +1820,7 @@
         "provenance:thbwiki"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T00:51:43Z"
     },
     {
@@ -1841,7 +1841,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T10:08:11Z"
     },
     {
@@ -1862,7 +1862,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T11:57:45Z"
     },
     {
@@ -1883,7 +1883,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T12:37:22Z"
     },
     {
@@ -1904,7 +1904,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T12:39:13Z"
     },
     {
@@ -1925,7 +1925,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T12:41:35Z"
     },
     {
@@ -1946,7 +1946,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T12:43:21Z"
     },
     {
@@ -1967,7 +1967,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T12:43:47Z"
     },
     {
@@ -1988,7 +1988,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T12:54:56Z"
     },
     {
@@ -2009,7 +2009,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T13:04:56Z"
     },
     {
@@ -2030,7 +2030,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-02-24T13:05:17Z"
     },
     {
@@ -2056,7 +2056,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-04-25T13:21:05Z"
     },
     {
@@ -2077,7 +2077,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-30T03:01:41Z"
     },
     {
@@ -2098,7 +2098,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T06:41:37Z"
     },
     {
@@ -2119,7 +2119,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T11:56:15Z"
     },
     {
@@ -2140,7 +2140,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T12:28:33Z"
     },
     {
@@ -2161,7 +2161,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T12:39:43Z"
     },
     {
@@ -2182,7 +2182,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T12:51:52Z"
     },
     {
@@ -2203,7 +2203,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T13:04:41Z"
     },
     {
@@ -2224,7 +2224,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T13:05:41Z"
     },
     {
@@ -2245,7 +2245,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T13:06:26Z"
     },
     {
@@ -2266,7 +2266,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T13:09:34Z"
     },
     {
@@ -2287,7 +2287,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T13:13:18Z"
     },
     {
@@ -2308,7 +2308,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T13:19:17Z"
     },
     {
@@ -2349,7 +2349,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T13:21:03Z"
     },
     {
@@ -2370,7 +2370,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T14:14:11Z"
     },
     {
@@ -2391,7 +2391,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-03T14:52:58Z"
     },
     {
@@ -2412,7 +2412,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-18T20:08:16Z"
     },
     {
@@ -2434,7 +2434,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-08-28T05:50:38Z"
     },
     {
@@ -2463,7 +2463,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-09T18:08:59Z"
     },
     {
@@ -2487,7 +2487,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-05-16T06:48:53Z"
     },
     {
@@ -2508,7 +2508,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-10T16:25:17Z"
     },
     {
@@ -2529,7 +2529,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-10T16:28:28Z"
     },
     {
@@ -2550,7 +2550,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-11T07:33:50Z"
     },
     {
@@ -2571,7 +2571,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-10T16:47:12Z"
     },
     {
@@ -2592,7 +2592,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-10T16:48:51Z"
     },
     {
@@ -2613,7 +2613,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-10T19:39:51Z"
     },
     {
@@ -2634,7 +2634,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-10T21:12:31Z"
     },
     {
@@ -2658,7 +2658,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-01T16:12:46Z"
     },
     {
@@ -2679,7 +2679,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-11T00:16:29Z"
     },
     {
@@ -2700,7 +2700,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-11T02:13:11Z"
     },
     {
@@ -2721,7 +2721,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-11T03:39:23Z"
     },
     {
@@ -2742,7 +2742,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-11T04:14:18Z"
     },
     {
@@ -2763,7 +2763,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-11T04:14:59Z"
     },
     {
@@ -2784,7 +2784,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-11T06:58:56Z"
     },
     {
@@ -2805,7 +2805,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-11T08:21:57Z"
     },
     {
@@ -2826,7 +2826,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-22T13:23:59Z"
     },
     {
@@ -2854,7 +2854,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-13T14:45:51Z"
     },
     {
@@ -2883,7 +2883,7 @@
         "provenance:thbwiki"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-15T06:55:08Z"
     },
     {
@@ -2909,7 +2909,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-08-26T00:12:52Z"
     },
     {
@@ -2950,7 +2950,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-16T17:00:01Z"
     },
     {
@@ -2971,7 +2971,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-16T17:15:05Z"
     },
     {
@@ -2992,7 +2992,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-16T17:16:05Z"
     },
     {
@@ -3013,7 +3013,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-16T17:49:03Z"
     },
     {
@@ -3034,7 +3034,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-16T18:01:04Z"
     },
     {
@@ -3055,7 +3055,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-16T18:01:33Z"
     },
     {
@@ -3076,7 +3076,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-16T18:14:34Z"
     },
     {
@@ -3097,7 +3097,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-16T23:21:46Z"
     },
     {
@@ -3118,7 +3118,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-17T03:56:39Z"
     },
     {
@@ -3139,7 +3139,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-17T06:29:57Z"
     },
     {
@@ -3160,7 +3160,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-17T06:30:52Z"
     },
     {
@@ -3181,7 +3181,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-18T07:01:28Z"
     },
     {
@@ -3202,7 +3202,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-17T07:52:38Z"
     },
     {
@@ -3223,7 +3223,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-29T06:02:16Z"
     },
     {
@@ -3244,7 +3244,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-18T09:20:50Z"
     },
     {
@@ -3266,7 +3266,7 @@
         "mapper_tags"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-23T22:20:38Z"
     },
     {
@@ -3275,7 +3275,7 @@
       "title": "Maid no Kokoro ha Ayatsuri Doll",
       "creator": "Ekrem Imamoglu",
       "source": "東方花映塚　～ Phantasmagoria of Flower View.",
-      "status": "pending",
+      "status": "graveyard",
       "modes": [
         "osu"
       ],
@@ -3294,7 +3294,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-09-05T19:43:29Z"
     },
     {
@@ -3302,8 +3302,8 @@
       "artist": "Halozy feat. Nanahira",
       "title": "Monosugoi Kuruttoru Flan-chan ga Monosugoi Uta",
       "creator": "Takane",
-      "source": "東方紅魔郷　～ the Embodiment of Scarlet Devil",
-      "status": "graveyard",
+      "source": "東方紅魔郷　～ the Embodiment of Scarlet Devil.",
+      "status": "ranked",
       "modes": [
         "osu"
       ],
@@ -3320,8 +3320,8 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
-      "osu_last_updated": "2026-08-31T07:07:09Z"
+      "last_checked": "2027-01-01",
+      "osu_last_updated": "2026-11-15T14:14:43Z"
     },
     {
       "beatmapset_id": 2342737,
@@ -3340,7 +3340,7 @@
         "tmc:4th"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-18T21:46:52Z"
     },
     {
@@ -3363,7 +3363,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-10T11:41:07Z"
     },
     {
@@ -3392,7 +3392,7 @@
         "provenance:arrangement-chronicle-original-theme"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-10T15:39:04Z"
     },
     {
@@ -3417,7 +3417,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-23T18:09:32Z"
     },
     {
@@ -3438,7 +3438,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-30T22:32:44Z"
     },
     {
@@ -3459,7 +3459,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-01-02T22:37:58Z"
     },
     {
@@ -3484,7 +3484,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-06T11:57:13Z"
     },
     {
@@ -3513,7 +3513,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-05T13:25:39Z"
     },
     {
@@ -3533,7 +3533,7 @@
         "tournament:google_sheet:tmf-2025:audited"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-30T18:31:43Z"
     },
     {
@@ -3554,7 +3554,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-01T06:30:42Z"
     },
     {
@@ -3575,7 +3575,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-31T16:32:45Z"
     },
     {
@@ -3596,7 +3596,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-10T15:55:33Z"
     },
     {
@@ -3617,7 +3617,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-06-22T15:41:12Z"
     },
     {
@@ -3638,7 +3638,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-31T16:58:21Z"
     },
     {
@@ -3659,7 +3659,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-09T16:14:42Z"
     },
     {
@@ -3680,7 +3680,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-17T15:27:33Z"
     },
     {
@@ -3701,7 +3701,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-03T16:54:01Z"
     },
     {
@@ -3722,7 +3722,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-31T17:24:17Z"
     },
     {
@@ -3743,7 +3743,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-11-21T07:58:53Z"
     },
     {
@@ -3764,7 +3764,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-31T17:37:51Z"
     },
     {
@@ -3785,7 +3785,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-31T17:44:48Z"
     },
     {
@@ -3806,7 +3806,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-31T18:06:07Z"
     },
     {
@@ -3827,7 +3827,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-31T19:30:10Z"
     },
     {
@@ -3848,7 +3848,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-03-31T21:37:18Z"
     },
     {
@@ -3869,7 +3869,7 @@
         "tournament:1661"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-01T03:35:19Z"
     },
     {
@@ -3892,7 +3892,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-07T14:28:55Z"
     },
     {
@@ -3916,7 +3916,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-03T15:45:19Z"
     },
     {
@@ -3941,7 +3941,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-05T17:59:03Z"
     },
     {
@@ -3968,7 +3968,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-06T07:55:50Z"
     },
     {
@@ -3990,7 +3990,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-24T13:39:50Z"
     },
     {
@@ -4013,7 +4013,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-10-10T16:09:41Z"
     },
     {
@@ -4036,7 +4036,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-09T21:35:31Z"
     },
     {
@@ -4065,7 +4065,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-01-12T09:55:24Z"
     },
     {
@@ -4090,7 +4090,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-10T14:12:25Z"
     },
     {
@@ -4111,7 +4111,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-09-22T14:33:53Z"
     },
     {
@@ -4139,7 +4139,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-11T14:26:12Z"
     },
     {
@@ -4160,7 +4160,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-25T22:24:08Z"
     },
     {
@@ -4184,7 +4184,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-05T08:30:58Z"
     },
     {
@@ -4202,11 +4202,13 @@
       "original_themes": [],
       "evidence": [
         "forum_queue:sd_touhou",
+        "known_touhou_artist",
+        "mapper_tags",
         "osu_source",
         "review:legacy-generic-confidence-2026-10"
       ],
       "confidence": "candidate",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-11-06T10:37:00Z"
     },
     {
@@ -4227,7 +4229,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-06T10:28:10Z"
     },
     {
@@ -4254,7 +4256,7 @@
         "provenance:arrangement-chronicle-bad-apple"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-18T12:25:32Z"
     },
     {
@@ -4263,7 +4265,7 @@
       "title": "The Empress",
       "creator": "foss",
       "source": "東方紅魔郷　～ the Embodiment of Scarlet Devil.",
-      "status": "pending",
+      "status": "ranked",
       "modes": [
         "osu"
       ],
@@ -4280,7 +4282,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-09-23T00:18:40Z"
     },
     {
@@ -4308,7 +4310,7 @@
         "provenance:arrangement-chronicle-original-theme"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-23T17:15:31Z"
     },
     {
@@ -4328,7 +4330,7 @@
         "forum_queue:sd_touhou"
       ],
       "confidence": "candidate",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-01-13T23:00:54Z"
     },
     {
@@ -4349,7 +4351,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-11T13:39:19Z"
     },
     {
@@ -4374,7 +4376,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-31T01:49:33Z"
     },
     {
@@ -4403,7 +4405,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-24T02:46:52Z"
     },
     {
@@ -4427,7 +4429,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-23T11:36:51Z"
     },
     {
@@ -4436,7 +4438,7 @@
       "title": "Reichi no Taiyou Shinkou ~ Nuclear Fusion",
       "creator": "Regou",
       "source": "東方地霊殿　～ Subterranean Animism.",
-      "status": "pending",
+      "status": "ranked",
       "modes": [
         "osu",
         "taiko"
@@ -4456,8 +4458,8 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
-      "osu_last_updated": "2026-09-08T16:49:33Z"
+      "last_checked": "2027-01-01",
+      "osu_last_updated": "2026-11-24T16:06:10Z"
     },
     {
       "beatmapset_id": 2360955,
@@ -4484,7 +4486,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-26T05:14:37Z"
     },
     {
@@ -4533,7 +4535,7 @@
         "tournament:2163"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-08T19:31:19Z"
     },
     {
@@ -4561,7 +4563,7 @@
         "provenance:arrangement-chronicle-original-theme"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-04-28T12:24:51Z"
     },
     {
@@ -4585,7 +4587,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-10T09:49:34Z"
     },
     {
@@ -4610,7 +4612,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-05T02:49:12Z"
     },
     {
@@ -4635,7 +4637,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-15T12:03:00Z"
     },
     {
@@ -4659,7 +4661,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-10-26T19:16:49Z"
     },
     {
@@ -4683,7 +4685,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-22T15:40:00Z"
     },
     {
@@ -4710,7 +4712,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-09T22:45:03Z"
     },
     {
@@ -4737,7 +4739,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-09T17:00:17Z"
     },
     {
@@ -4759,7 +4761,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-20T17:36:45Z"
     },
     {
@@ -4788,7 +4790,7 @@
         "mapper_tags"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-18T07:47:02Z"
     },
     {
@@ -4815,7 +4817,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-07T07:23:21Z"
     },
     {
@@ -4835,7 +4837,7 @@
         "tournament:2163"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-01-26T17:48:50Z"
     },
     {
@@ -4862,7 +4864,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-08-23T11:42:27Z"
     },
     {
@@ -4883,7 +4885,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-06-16T14:18:00Z"
     },
     {
@@ -4904,7 +4906,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-09T18:50:20Z"
     },
     {
@@ -4929,7 +4931,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-15T20:43:46Z"
     },
     {
@@ -4957,7 +4959,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-17T00:47:48Z"
     },
     {
@@ -4986,7 +4988,7 @@
         "mapper_tags"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-17T11:11:52Z"
     },
     {
@@ -5007,7 +5009,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-11-13T13:42:57Z"
     },
     {
@@ -5036,7 +5038,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-21T10:42:23Z"
     },
     {
@@ -5065,7 +5067,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-27T06:39:56Z"
     },
     {
@@ -5086,7 +5088,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-12-31T12:45:55Z"
     },
     {
@@ -5107,7 +5109,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-21T14:57:21Z"
     },
     {
@@ -5131,7 +5133,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-13T19:20:40Z"
     },
     {
@@ -5154,7 +5156,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-19T08:54:20Z"
     },
     {
@@ -5174,7 +5176,7 @@
         "tournament:2163"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-07-21T04:33:12Z"
     },
     {
@@ -5203,7 +5205,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-26T03:56:26Z"
     },
     {
@@ -5230,7 +5232,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-26T17:44:36Z"
     },
     {
@@ -5250,7 +5252,7 @@
         "tournament:2163"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-19T08:17:24Z"
     },
     {
@@ -5271,7 +5273,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-05-30T21:11:23Z"
     },
     {
@@ -5298,7 +5300,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-16T07:05:40Z"
     },
     {
@@ -5319,7 +5321,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-10-03T04:13:04Z"
     },
     {
@@ -5341,7 +5343,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-05T16:08:45Z"
     },
     {
@@ -5350,7 +5352,7 @@
       "title": "Forgo Thy Flesh (Feat. Ticafr)",
       "creator": "Maaadbot",
       "source": "東方靈異伝　～ Highly Responsive to Prayers",
-      "status": "pending",
+      "status": "graveyard",
       "modes": [
         "osu"
       ],
@@ -5369,7 +5371,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-09-04T15:57:49Z"
     },
     {
@@ -5391,7 +5393,7 @@
         "mapper_tags"
       ],
       "confidence": "candidate",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-06T09:02:57Z"
     },
     {
@@ -5412,7 +5414,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-11-24T03:21:55Z"
     },
     {
@@ -5433,7 +5435,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-11-01T03:34:37Z"
     },
     {
@@ -5455,7 +5457,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-07T05:23:25Z"
     },
     {
@@ -5483,7 +5485,7 @@
         "manual:verified"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-08T10:05:46Z"
     },
     {
@@ -5512,7 +5514,7 @@
         "provenance:arrangement-chronicle-bad-apple"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-08T15:49:06Z"
     },
     {
@@ -5533,7 +5535,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-09-09T09:11:52Z"
     },
     {
@@ -5553,7 +5555,7 @@
         "forum_queue:sd_touhou"
       ],
       "confidence": "candidate",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-09-28T00:49:53Z"
     },
     {
@@ -5582,7 +5584,7 @@
         "mapper_tags"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-06-04T18:44:37Z"
     },
     {
@@ -5604,7 +5606,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-10T19:41:09Z"
     },
     {
@@ -5633,7 +5635,7 @@
         "provenance:arrangement-chronicle-original-theme"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-27T08:32:40Z"
     },
     {
@@ -5657,7 +5659,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-25T04:22:26Z"
     },
     {
@@ -5686,8 +5688,8 @@
         "provenance:arrangement-chronicle-bad-apple"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
-      "osu_last_updated": "2026-07-04T19:17:24Z"
+      "last_checked": "2027-01-01",
+      "osu_last_updated": "2026-11-28T20:26:37Z"
     },
     {
       "beatmapset_id": 2389297,
@@ -5710,7 +5712,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-21T06:07:06Z"
     },
     {
@@ -5735,7 +5737,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-10-04T10:46:50Z"
     },
     {
@@ -5756,7 +5758,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-25T11:19:03Z"
     },
     {
@@ -5778,7 +5780,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-20T03:24:01Z"
     },
     {
@@ -5796,11 +5798,12 @@
       "original_themes": [],
       "evidence": [
         "forum_queue:sd_touhou",
+        "mapper_tags",
         "osu_source",
         "review:legacy-generic-confidence-2026-10"
       ],
       "confidence": "candidate",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-11-23T19:15:56Z"
     },
     {
@@ -5821,7 +5824,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-11-07T16:47:34Z"
     },
     {
@@ -5841,7 +5844,7 @@
         "tournament:2163"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-21T13:45:51Z"
     },
     {
@@ -5862,7 +5865,7 @@
         "tournament:google_sheet:ogc-2025-jp"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-06-23T12:02:03Z"
     },
     {
@@ -5889,7 +5892,7 @@
       "title": "Galaxy Collapse",
       "creator": "Firiiu",
       "source": "東方星蓮船　～ Undefined Fantastic Object.",
-      "status": "graveyard",
+      "status": "pending",
       "modes": [
         "osu"
       ],
@@ -5905,8 +5908,8 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
-      "osu_last_updated": "2026-05-01T21:58:16Z"
+      "last_checked": "2027-01-01",
+      "osu_last_updated": "2026-12-26T17:13:29Z"
     },
     {
       "beatmapset_id": 2392966,
@@ -5928,7 +5931,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-04-26T10:32:11Z"
     },
     {
@@ -5952,7 +5955,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-08-03T12:53:40Z"
     },
     {
@@ -5974,7 +5977,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-09-14T09:33:29Z"
     },
     {
@@ -5995,7 +5998,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-09-14T11:09:11Z"
     },
     {
@@ -6018,7 +6021,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-26T12:10:53Z"
     },
     {
@@ -6038,7 +6041,7 @@
         "tournament:2163"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-12-12T18:15:39Z"
     },
     {
@@ -6063,7 +6066,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-08-20T06:41:04Z"
     },
     {
@@ -6090,7 +6093,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2026-03-01T16:26:46Z"
     },
     {
@@ -6114,7 +6117,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-09-22T15:48:53Z"
     },
     {
@@ -6134,7 +6137,7 @@
         "tournament:google_sheet:ogc-2025-jp"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-05T14:43:32Z"
     },
     {
@@ -6156,7 +6159,7 @@
         "osu_source"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-09T16:27:37Z"
     },
     {
@@ -6177,7 +6180,7 @@
         "tournament:google_sheet:ogc-2025-jp"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-07T12:02:49Z"
     },
     {
@@ -6197,7 +6200,7 @@
         "tournament:google_sheet:ogc-2025-jp"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-07T12:05:15Z"
     },
     {
@@ -6217,7 +6220,7 @@
         "tournament:google_sheet:ogc-2025-jp"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-07T12:15:51Z"
     },
     {
@@ -6237,7 +6240,7 @@
         "tournament:google_sheet:ogc-2025-jp"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-07T12:46:55Z"
     },
     {
@@ -6266,7 +6269,7 @@
         "provenance:arrangement-chronicle-bad-apple"
       ],
       "confidence": "verified",
-      "last_checked": "2026-10-01",
+      "last_checked": "2027-01-01",
       "osu_last_updated": "2025-07-07T15:12:41Z"
     }
   ]
